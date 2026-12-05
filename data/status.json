@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-04T20:23:13.973104+00:00",
+  "updated_at": "2026-12-05T06:20:11.171917+00:00",
   "channels": {
     "demo-news": {
       "status": "offline",
       "http_status": 404,
-      "response_time_ms": 87,
+      "response_time_ms": 137,
       "content_type": "text/html; charset=utf-8",
       "error": "HTTP Error 404: Not Found"
     },
     "demo-sports": {
       "status": "offline",
       "http_status": 404,
-      "response_time_ms": 40,
+      "response_time_ms": 21,
       "content_type": "text/html; charset=utf-8",
       "error": "HTTP Error 404: Not Found"
     }
