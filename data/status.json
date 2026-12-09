@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-09T03:18:20.181350+00:00",
+  "updated_at": "2026-12-09T20:03:53.731912+00:00",
   "channels": {
     "demo-news": {
       "status": "offline",
-      "http_status": 404,
-      "response_time_ms": 62,
-      "content_type": "text/html; charset=utf-8",
-      "error": "HTTP Error 404: Not Found"
+      "http_status": 403,
+      "response_time_ms": 173,
+      "content_type": "text/html; charset=UTF-8",
+      "error": "HTTP Error 403: Forbidden"
     },
     "demo-sports": {
       "status": "offline",
-      "http_status": 404,
-      "response_time_ms": 32,
-      "content_type": "text/html; charset=utf-8",
-      "error": "HTTP Error 404: Not Found"
+      "http_status": 403,
+      "response_time_ms": 41,
+      "content_type": "text/html; charset=UTF-8",
+      "error": "HTTP Error 403: Forbidden"
     }
   }
 }
